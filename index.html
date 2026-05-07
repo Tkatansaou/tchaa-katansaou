@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tchaa KATANSAOU — Ingénieur Génie Sanitaire &amp; Épidémiologiste</title>
+    <meta name="description" content="CV de KATANSAOU Tchaa — Ingénieur Génie Sanitaire &amp; Épidémiologiste de Terrain. 15+ ans d'expérience en gestion de l'environnement et surveillance épidémiologique au Togo.">
+    <meta property="og:title" content="Tchaa KATANSAOU — Ingénieur Génie Sanitaire &amp; Épidémiologiste">
+    <meta property="og:description" content="15+ ans d'expérience en génie sanitaire, environnement et épidémiologie de terrain au Togo. Point focal Convention de Minamata.">
+    <meta property="og:type" content="profile">
+    <meta property="og:locale" content="fr_TG">
+    <meta property="og:image" content="/photo-profil.jpg">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <!-- SVG Noise Filter for Visual Texture -->
+    <svg style="display:none;">
+      <filter id="noiseFilter">
+        <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" result="noise" />
+        <feColorMatrix type="matrix" values="1 0 0 0 0, 0 1 0 0 0, 0 0 1 0 0, 0 0 0 0.05 0" in="noise" result="coloredNoise" />
+        <feComposite operator="in" in="coloredNoise" in2="SourceGraphic" result="composite" />
+        <feBlend mode="multiply" in="composite" in2="SourceGraphic" />
+      </filter>
+    </svg>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
